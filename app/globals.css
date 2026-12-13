@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-asfalto: #000000;
+  --color-carbon: #121212;
+  --color-linea: #2b2b2b;
+  --color-niebla: #9c9c9c;
+  --color-reflejante: #ffd60a;
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+  --font-crono: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+html { color-scheme: dark; }
+body { background: var(--color-asfalto); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-reflejante); outline-offset: 3px; }
+
+@layer components {
+  .campo { @apply mt-1 w-full border border-linea bg-carbon px-3 py-3 text-base text-white focus:border-white; }
+  .boton { @apply inline-block cursor-pointer bg-white px-5 py-3 font-semibold text-black hover:bg-reflejante disabled:cursor-wait disabled:opacity-60; }
+  .enlace { @apply cursor-pointer underline underline-offset-4 hover:text-reflejante; }
+}
